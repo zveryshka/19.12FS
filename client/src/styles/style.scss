@@ -1,0 +1,15 @@
+@use "./clearDefault";
+@use "./color" as colors;
+@use "./fonts" as fonts;
+
+
+body {
+    background-color: colors.$color-2;
+    @include fonts.text;
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}

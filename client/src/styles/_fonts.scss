@@ -1,0 +1,20 @@
+@font-face {
+    font-family: text;
+    src: url("Lexend-VariableFont_wght.ttf");
+}
+@font-face {
+    font-family: title;
+    src: url("Solway-Regular.ttf");
+}
+
+@mixin text {
+    font-family: text, serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+@mixin title {
+    font-family: title, serif;
+    font-weight: 400;
+    font-style: normal;
+}
